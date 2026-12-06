@@ -1,0 +1,10 @@
+numpy
+dpkt
+tqdm
+tensorflow
+tensorflow-addons
+scikit-learn
+scapy
+pyshark
+psutil
+iteration_utilities
